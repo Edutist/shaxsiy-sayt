@@ -1,0 +1,21 @@
+# Maxfiy sozlamalar (parol, kalitlar) — hech qachon yuklanmasin
+.env
+.env.*
+
+# Shu kompyuterga tegishli Claude sozlamalari
+.claude/
+
+# Netlify'ning mahalliy fayllari
+.netlify/
+
+# Muharrir va tizim fayllari
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Keraksiz fayllar
+node_modules/
+*.log
+*.tmp
